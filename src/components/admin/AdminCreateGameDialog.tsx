@@ -47,6 +47,10 @@ export default function AdminCreateGameDialog({
 
   if (!open) return null;
 
+  const sortedPlatforms = [...platforms].sort((a, b) =>
+    a.name.localeCompare(b.name, 'es', { sensitivity: 'base' }),
+  );
+
   const isValid = platformSlug !== '' && title.trim() !== '' && /^[a-z0-9][a-z0-9-]*$/.test(slug);
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -78,7 +82,7 @@ export default function AdminCreateGameDialog({
               disabled={loading}
               required
             >
-              {platforms.map((p) => (
+              {sortedPlatforms.map((p) => (
                 <option key={p.slug} value={p.slug}>
                   {p.name}
                 </option>

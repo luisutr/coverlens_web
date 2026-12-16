@@ -1,4 +1,4 @@
-export type CatalogSort = 'rating_desc' | 'title' | 'value_desc' | 'platform';
+export type CatalogSort = 'rating_desc' | 'title' | 'value_desc' | 'platform' | 'date_desc' | 'date_asc';
 
 export type PlatformInfo = {
   slug: string;
@@ -22,6 +22,8 @@ export type BrowseGame = {
   coverUrl: string | null;
   marketValueEUR: number | null;
   rating: number | null;
+  releaseYear?: number | null;
+  releaseDate?: string | null;
   castilianText: boolean;
   castilianVoice: boolean;
   /** true = físico, false = solo digital, null = sin clasificar */

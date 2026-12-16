@@ -18,6 +18,10 @@ export default function PlatformPicker({
 }: PlatformPickerProps) {
   if (!open) return null;
 
+  const sortedPlatforms = [...platforms].sort((a, b) =>
+    a.name.localeCompare(b.name, 'es', { sensitivity: 'base' }),
+  );
+
   return (
     <div className={styles.overlay} onClick={onClose} role="presentation">
       <div
@@ -46,7 +50,7 @@ export default function PlatformPicker({
               Todas las plataformas
             </button>
           </li>
-          {platforms.map((p) => (
+          {sortedPlatforms.map((p) => (
             <li key={p.slug}>
               <button
                 type="button"

@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import type { CatalogFilters, CatalogSort } from '../types/catalog';
 
-const SORTS: CatalogSort[] = ['rating_desc', 'title', 'value_desc', 'platform'];
+const SORTS: CatalogSort[] = ['rating_desc', 'title', 'value_desc', 'platform', 'date_desc', 'date_asc'];
 
 const DEFAULT_SORT: CatalogSort = 'rating_desc';
 
@@ -80,6 +80,8 @@ export function useCatalogFilters() {
 export const SORT_OPTIONS: { key: CatalogSort; label: string }[] = [
   { key: 'rating_desc', label: 'Puntuación' },
   { key: 'title', label: 'Título' },
+  { key: 'date_desc', label: 'Más nuevos' },
+  { key: 'date_asc', label: 'Más antiguos' },
   { key: 'value_desc', label: 'Valor' },
   { key: 'platform', label: 'Plataforma' },
 ];

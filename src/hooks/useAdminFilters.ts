@@ -4,7 +4,7 @@ import type { AdminFilters } from '../types/admin';
 import type { CatalogSort } from '../types/catalog';
 import { SORT_OPTIONS } from './useCatalogFilters';
 
-const SORTS: CatalogSort[] = ['rating_desc', 'title', 'value_desc', 'platform'];
+const SORTS: CatalogSort[] = ['rating_desc', 'title', 'value_desc', 'platform', 'date_desc', 'date_asc'];
 const DEFAULT_SORT: CatalogSort = 'title';
 
 function parseSort(value: string | null): CatalogSort {
