@@ -2,9 +2,10 @@
 """HSTS y CSP upgrade-insecure-requests en el vhost; browse.php HTTPS forzado."""
 import paramiko
 
-HOST = "195.110.59.186"
-USER = "root"
-PASSWORD = __import__("vps_creds").PASSWORD
+_creds = __import__("vps_creds")
+HOST = _creds.HOST
+USER = _creds.USER
+PASSWORD = _creds.PASSWORD
 DOMAIN = "covers.cholloweb.es"
 VHOST_PATH = f"/usr/local/lsws/conf/vhosts/{DOMAIN}/vhost.conf"
 BROWSE_PHP = f"/home/{DOMAIN}/public_html/api/browse.php"

@@ -6,9 +6,10 @@ También instala cert con acme.sh --install-cert y recarga LiteSpeed.
 import paramiko
 import sys
 
-HOST = "195.110.59.186"
-USER = "root"
-PASSWORD = __import__("vps_creds").PASSWORD
+_creds = __import__("vps_creds")
+HOST = _creds.HOST
+USER = _creds.USER
+PASSWORD = _creds.PASSWORD
 DOMAIN = "covers.cholloweb.es"
 VH_ROOT = f"/home/{DOMAIN}"
 SSL_DIR = f"{VH_ROOT}/ssl"

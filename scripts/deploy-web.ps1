@@ -1,10 +1,10 @@
-# Sube solo la SPA (dist/) al VPS. NO toca games/, covers/ ni api/.
+﻿# Sube solo la SPA (dist/) al VPS. NO toca games/, covers/ ni api/.
 # Requiere: rsync o scp + acceso SSH al VPS (ver datos_vps/VPS_CONEXION.md).
 
 $ErrorActionPreference = "Stop"
 
 $Dist = Join-Path $PSScriptRoot "..\dist"
-$VpsHost = "195.110.59.186"
+$VpsHost = "189.105.59.96"
 $VpsUser = "root"
 $VpsPath = "/home/covers.cholloweb.es/public_html"
 
